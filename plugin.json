@@ -1,0 +1,17 @@
+{
+  "name": "tst-tdd-red-green-refactor",
+  "displayName": "Test-Driven Development (Red-Green-Refactor) Workflow (Quy trình phát triển hướng kiểm thử TDD (Red-Green-Refactor))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-tdd-red-green-refactor",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Test-Driven Development (Red-Green-Refactor) Workflow | Quy trình phát triển hướng kiểm thử TDD (Red-Green-Refactor) - Áp dụng TDD Red-Green-Refactor chặt chẽ theo từng lát cắt nhỏ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-tdd-red-green-refactor (Quy trình phát triển hướng kiểm thử TDD (Red-Green-Refactor)) to my current task",
+    "Validate inputs and checklist for tst-tdd-red-green-refactor"
+  ]
+}
